@@ -119,6 +119,8 @@ java -jar spring-cloud-eureka-service-1.0-SNAPSHOT.jar --spring.profiles.active=
 
 在localhost:20001中看到EUREKA-SERVER有两个可以节点
 
+***![](https://note.youdao.com/yws/public/resource/e63c5e551878f84b2811d0b9d725d554/xmlnote/1E288F5697474AC6A9F0217690F77FCC/14777)
+
 ![image](https://note.youdao.com/yws/public/resource/e63c5e551878f84b2811d0b9d725d554/xmlnote/1E288F5697474AC6A9F0217690F77FCC/14777)
 
 同理在localhost:20001也有两个       
